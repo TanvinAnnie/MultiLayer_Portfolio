@@ -1,154 +1,471 @@
-export default function Home() {
+export default function HeroSection() {
   return (
-    <div className="text-white bg-black">
-      
-      {/* Hero Section */}
-      <section className="min-h-[85vh] flex items-center">
-        <div className="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
-          
-          {/* Left Side */}
-          <div>
-            <p className="text-pink-400 text-lg mb-4 tracking-wide">
-              Welcome To My World ✨
-            </p>
+    <section>
+    <section className="bg-[#f5f5f5] min-h-screen flex items-center overflow-hidden">
+      <div className="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-10 items-center">
 
-            <h1 className="text-5xl md:text-7xl font-bold leading-tight mb-6">
-              Hello!This is <br />
-              <span className="text-pink-500">
-                Tanvin Annie
+        {/* LEFT CONTENT */}
+        <div>
+          <h1 className="text-[55px] lg:text-[76px] font-bold leading-[1.05] text-[#0B1B3B] mb-8">
+            We boost <br />
+            growth for your <br />
+            startup business
+          </h1>
+
+          <p className="text-gray-600 text-lg leading-relaxed max-w-lg mb-10">
+            Our goal is top at the heart of creativity services
+            industry as a digital creator. It has a great impact
+            on business growth.
+          </p>
+          <div className="flex items-center gap-8">
+
+            <button className="bg-orange-500 hover:bg-orange-600 text-white px-8 py-4 rounded-xl font-semibold shadow-lg transition">
+              Get Started
+            </button>
+
+            <button className="flex items-center gap-4 group">
+
+              <div className="relative flex items-center justify-center">
+
+                <div className="absolute w-14 h-14 border-[4px] border-orange-500 border-l-transparent rounded-full rotate-45"></div>
+
+                <div className="w-12 h-12 bg-white rounded-full shadow-md flex items-center justify-center">
+                  <div className="w-0 h-0 border-l-[10px] border-l-gray-700 border-y-[7px] border-y-transparent ml-1"></div>
+                </div>
+
+              </div>
+
+              <span className="font-semibold text-[#0B1B3B] group-hover:text-orange-500">
+                Learn More
               </span>
-            </h1>
 
-            <p className="text-gray-400 text-lg leading-relaxed mb-8">
-              A passionate dreamer, creator, and future developer.
-              I love beautiful designs, creative ideas, and building
-              amazing experiences on the web.
-            </p>
+            </button>
 
-            <div className="flex gap-4">
-              <button className="bg-pink-600 hover:bg-pink-700 px-7 py-3 rounded-2xl font-semibold transition duration-300">
-                About Me
-              </button>
-
-              <button className="border border-pink-500 hover:bg-pink-500 px-7 py-3 rounded-2xl font-semibold transition duration-300">
-                Contact
-              </button>
-            </div>
-          </div>
-
-          {/* Right Side Image */}
-          <div className="flex justify-center">
-            <div className="relative">
-              
-              {/* Glow */}
-              <div className="absolute inset-0 bg-pink-500 opacity-20 blur-3xl rounded-full"></div>
-
-              {/* Image */}
-              <img
-                src="https://i.ibb.co/f1Y0Q6T/girl.png"
-                alt="Tanvin"
-                className="relative w-[320px] md:w-[430px] rounded-[40px] border border-pink-500 shadow-2xl"
-              />
-            </div>
           </div>
         </div>
-      </section>
 
-      {/* About Section */}
-      <section className="py-24">
-        <div className="max-w-6xl mx-auto px-6">
-          
-          <div className="text-center mb-16">
-            <h2 className="text-4xl font-bold mb-4">
-              About Tanvin
-            </h2>
+        <div className="flex justify-center">
+        <img
+          src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=800&q=80"
+          alt="Business Team"
+          className="w-full max-w-xl rounded-3xl"
+        />
+      </div>
+      </div>
+    </section>
+  <section className="bg-[#f5f5f5] py-24 overflow-hidden">
+      <div className="max-w-7xl mx-auto px-6">
 
-            <p className="text-gray-400 max-w-2xl mx-auto text-lg">
-              A simple girl with big dreams, positive energy,
-              and a beautiful heart. Passionate about learning,
-              creativity, and inspiring others.
-            </p>
-          </div>
+        {/* Heading */}
+        <div className="text-center mb-20">
+          <p className="uppercase tracking-[8px] text-gray-500 text-xs mb-3">
+            Service
+          </p>
 
-          <div className="grid md:grid-cols-3 gap-8">
-            
-            {[
-              {
-                title: "Creative",
-                desc: "Loves art, design, and creative thinking.",
-              },
-              {
-                title: "Friendly",
-                desc: "Kind-hearted and always supportive.",
-              },
-              {
-                title: "Dreamer",
-                desc: "Believes in achieving goals and success.",
-              },
-            ].map((item) => (
-              <div
-                key={item.title}
-                className="bg-gray-900 border border-gray-800 rounded-3xl p-8 hover:border-pink-500 hover:-translate-y-2 transition duration-300"
-              >
-                <h3 className="text-2xl font-semibold mb-4 text-pink-400">
-                  {item.title}
-                </h3>
-
-                <p className="text-gray-400 leading-relaxed">
-                  {item.desc}
-                </p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Gallery Section */}
-      <section className="py-24">
-        <div className="max-w-7xl mx-auto px-6">
-          
-          <h2 className="text-4xl font-bold text-center mb-16">
-            Beautiful Moments 📸
+          <h2 className="text-[55px] font-bold text-[#0B1B3B]">
+            Our Vison & Our Goal
           </h2>
-
-          <div className="grid md:grid-cols-3 gap-6">
-            
-            {[
-              "https://images.unsplash.com/photo-1524504388940-b1c1722653e1",
-              "https://images.unsplash.com/photo-1517841905240-472988babdf9",
-              "https://images.unsplash.com/photo-1494790108377-be9c29b29330",
-            ].map((img, index) => (
-              <div
-                key={index}
-                className="overflow-hidden rounded-3xl border border-gray-800 hover:border-pink-500 transition duration-300"
-              >
-                <img
-                  src={img}
-                  alt="gallery"
-                  className="w-full h-[400px] object-cover hover:scale-110 transition duration-500"
-                />
-              </div>
-            ))}
-          </div>
         </div>
-      </section>
 
-      {/* Quote Section */}
-      <section className="py-24">
-        <div className="max-w-4xl mx-auto px-6">
-          
-          <div className="bg-gradient-to-r from-pink-600 to-rose-600 rounded-[40px] p-12 text-center shadow-2xl">
-            
-            <h2 className="text-4xl font-bold mb-6">
-              “Stay kind, stay beautiful, stay yourself.”
-            </h2>
+        {/* Cards */}
+        <div className="grid md:grid-cols-3 gap-10">
 
-            <p className="text-lg text-pink-100">
-              — Tanvin Annie 💖
+          {/* Card 1 */}
+          <div className="bg-white rounded-[30px] px-10 py-12 text-center shadow-[0_20px_50px_rgba(0,0,0,0.12)] hover:-translate-y-3 transition duration-300">
+
+            <div className="w-20 h-20 mx-auto bg-black rounded-2xl flex items-center justify-center text-white text-5xl mb-8">
+  🎨
+</div>
+
+            <h3 className="text-[38px] font-bold text-black mb-6">
+              Graphic Design
+            </h3>
+
+            <p className="text-gray-600 leading-9 mb-10">
+              Lorem ipsum dolor sit amet,
+              consectetur adipiscing elit.
+              Quisque dui mi, bibendum eu erat
+              id, ultricies semper metus. Nunc
+              dapibus laoreet dolor nec
+              imperdiet.
             </p>
+
+            <button className="bg-orange-500 hover:bg-orange-600 text-white px-8 py-4 rounded-xl font-semibold transition">
+              Learn More
+            </button>
+
           </div>
+
+          {/* Card 2 */}
+          <div className="bg-white rounded-[30px] px-10 py-12 text-center shadow-[0_20px_50px_rgba(0,0,0,0.12)] hover:-translate-y-3 transition duration-300">
+
+           <div className="w-20 h-20 mx-auto bg-black rounded-2xl flex items-center justify-center text-white text-5xl mb-8">
+  🎬
+</div>
+            <h3 className="text-[38px] font-bold text-black mb-6">
+              Video Editing
+            </h3>
+
+            <p className="text-gray-600 leading-9 mb-10">
+              Lorem ipsum dolor sit amet,
+              consectetur adipiscing elit.
+              Quisque dui mi, bibendum eu erat
+              id, ultricies semper metus. Nunc
+              dapibus laoreet dolor nec
+              imperdiet.
+            </p>
+
+            <button className="bg-orange-500 hover:bg-orange-600 text-white px-8 py-4 rounded-xl font-semibold transition">
+              Learn More
+            </button>
+
+          </div>
+
+          {/* Card 3 */}
+          <div className="bg-white rounded-[30px] px-10 py-12 text-center shadow-[0_20px_50px_rgba(0,0,0,0.12)] hover:-translate-y-3 transition duration-300">
+
+           <div className="w-20 h-20 mx-auto bg-black rounded-2xl flex items-center justify-center text-white text-5xl mb-8">
+  📣
+</div>
+
+            <h3 className="text-[38px] font-bold text-black mb-6">
+              Digital Marketing
+            </h3>
+
+            <p className="text-gray-600 leading-9 mb-10">
+              Lorem ipsum dolor sit amet,
+              consectetur adipiscing elit.
+              Quisque dui mi, bibendum eu erat
+              id, ultricies semper metus. Nunc
+              dapibus laoreet dolor nec
+              imperdiet.
+            </p>
+
+            <button className="bg-orange-500 hover:bg-orange-600 text-white px-8 py-4 rounded-xl font-semibold transition">
+              Learn More
+            </button>
+
+          </div>
+
         </div>
-      </section>
+        {/* Left Content */}
+<div className="flex flex-col justify-center px-6 py-10">
+
+  <h2 className="text-[38px] font-bold text-[#0B1B3B] leading-tight mb-8">
+    Many Blocks and <br />
+    Components
+  </h2>
+
+  <p className="text-gray-400 text-lg leading-8 mb-16 max-w-[280px]">
+    Startup Framework contains components
+    and complex blocks which can easily be
+    integrated into almost any design.
+  </p>
+
+  <button className="w-[150px] h-[55px] border border-gray-300 rounded-full text-[#0B1B3B] font-semibold hover:bg-white transition">
+    Explore
+  </button>
+
+</div>
+
+      </div>
+    </section>
+    <section className="bg-[#f5f5f5] py-28">
+      <div className="max-w-7xl mx-auto px-6">
+
+        {/* Heading */}
+        <div className="text-center mb-20">
+          <p className="uppercase tracking-[8px] text-gray-400 text-xs mb-4">
+            Testimonials
+          </p>
+
+          <h2 className="text-[55px] font-bold text-[#0B1B3B]">
+            What Clients say about us
+          </h2>
+        </div>
+
+        {/* Testimonials */}
+        <div className="grid md:grid-cols-2 gap-x-24 gap-y-20">
+
+          {/* Item 1 */}
+          <div className="flex gap-6">
+            <img
+  src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=200&h=200&fit=crop"
+  alt="Client"
+  className="w-16 h-16 rounded-xl object-cover"
+/>
+
+            <div>
+              <p className="text-[#0B1B3B] text-[22px] leading-10">
+                Get a fully retina ready site when
+                you build with Startup Framework.
+                Websites look sharper and more
+                gorgeous on devices with retina
+                display support
+              </p>
+
+              <h4 className="mt-8 uppercase tracking-[4px] text-gray-400 text-sm">
+                Rayhan Curran
+              </h4>
+            </div>
+          </div>
+
+          {/* Item 2 */}
+          <div className="flex gap-6">
+<img
+  src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200&h=200&fit=crop"
+  alt="Client"
+  className="w-16 h-16 rounded-xl object-cover"
+/>
+
+            <div>
+              <p className="text-[#0B1B3B] text-[22px] leading-10">
+                As a business targeting high net
+                worth individuals, we were looking
+                for a slick, cool and mini-malistic
+                design for our website
+              </p>
+
+              <h4 className="mt-8 uppercase tracking-[4px] text-gray-400 text-sm">
+                Kayley Frame
+              </h4>
+            </div>
+          </div>
+
+          {/* Item 3 */}
+          <div className="flex gap-6">
+           <img
+  src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=200&h=200&fit=crop"
+  alt="Client"
+  className="w-16 h-16 rounded-xl object-cover"
+/>
+
+            <div>
+              <p className="text-[#0B1B3B] text-[22px] leading-10">
+                The most important part of the
+                Startup Framework is the samples
+              </p>
+
+              <h4 className="mt-8 uppercase tracking-[4px] text-gray-400 text-sm">
+                Gene Whitfield
+              </h4>
+            </div>
+          </div>
+
+          {/* Item 4 */}
+          <div className="flex gap-6">
+            <img
+  src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=200&h=200&fit=crop"
+  alt="Client"
+  className="w-16 h-16 rounded-xl object-cover"
+/>
+
+            <div>
+              <p className="text-[#0B1B3B] text-[22px] leading-10">
+                I've built my website with Startup
+                just in one day, and it was ready-to-go.
+              </p>
+
+              <h4 className="mt-8 uppercase tracking-[4px] text-gray-400 text-sm">
+                Allan Kim
+              </h4>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+    <section className="bg-[#f5f5f5] py-28">
+
+  <div className="max-w-7xl mx-auto px-6">
+
+    {/* ================= TEAM SECTION ================= */}
+
+    <div className="text-center mb-16">
+
+      <p className="uppercase tracking-[8px] text-gray-400 text-xs mb-3">
+        Our Team
+      </p>
+
+      <h2 className="text-[55px] font-bold text-[#0B1B3B]">
+        Meet The Team
+      </h2>
+
     </div>
-  );
+
+    <div className="grid md:grid-cols-3 gap-8 mb-28">
+
+      {/* Team Card 1 */}
+      <div className="bg-white border border-gray-200 rounded-lg overflow-hidden">
+
+        <div className="py-10 flex flex-col items-center">
+
+         <img
+  src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=300&q=80"
+  alt="Team Member"
+  className="w-24 h-24 rounded-full object-cover mb-6"
+/>
+          <h3 className="text-xl font-bold text-[#0B1B3B]">
+            Vanessa Laird
+          </h3>
+
+          <p className="text-gray-400 uppercase tracking-[3px] text-sm mt-3">
+            UI Designer
+          </p>
+
+        </div>
+
+        <div className="grid grid-cols-3 border-t">
+
+          <div className="py-4 text-center border-r cursor-pointer hover:bg-gray-50">
+            🐦
+          </div>
+
+          <div className="py-4 text-center border-r cursor-pointer hover:bg-gray-50">
+            📘
+          </div>
+
+          <div className="py-4 text-center cursor-pointer hover:bg-gray-50">
+            🏀
+          </div>
+
+        </div>
+
+      </div>
+
+      {/* Team Card 2 */}
+      <div className="bg-white border border-gray-200 rounded-lg overflow-hidden">
+
+        <div className="py-10 flex flex-col items-center">
+
+          <img
+  src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=300&q=80"
+  alt="Team Member"
+  className="w-24 h-24 rounded-full object-cover mb-6"
+/>
+          <h3 className="text-xl font-bold text-[#0B1B3B]">
+            Mason Campbell
+          </h3>
+
+          <p className="text-gray-400 uppercase tracking-[3px] text-sm mt-3">
+            UI Designer
+          </p>
+
+        </div>
+
+        <div className="grid grid-cols-3 border-t">
+
+          <div className="py-4 text-center border-r cursor-pointer hover:bg-gray-50">
+            🐦
+          </div>
+
+          <div className="py-4 text-center border-r cursor-pointer hover:bg-gray-50">
+            📘
+          </div>
+
+          <div className="py-4 text-center cursor-pointer hover:bg-gray-50">
+            🏀
+          </div>
+
+        </div>
+
+      </div>
+
+      {/* Team Card 3 */}
+      <div className="bg-white border border-gray-200 rounded-lg overflow-hidden">
+
+        <div className="py-10 flex flex-col items-center">
+
+         <img
+  src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=300&q=80"
+  alt="Team Member"
+  className="w-24 h-24 rounded-full object-cover mb-6"
+/>
+
+          <h3 className="text-xl font-bold text-[#0B1B3B]">
+            Irea Evans
+          </h3>
+
+          <p className="text-gray-400 uppercase tracking-[3px] text-sm mt-3">
+            Client Manager
+          </p>
+
+        </div>
+
+        <div className="grid grid-cols-3 border-t">
+
+          <div className="py-4 text-center border-r cursor-pointer hover:bg-gray-50">
+            🐦
+          </div>
+
+          <div className="py-4 text-center border-r cursor-pointer hover:bg-gray-50">
+            📘
+          </div>
+
+          <div className="py-4 text-center cursor-pointer hover:bg-gray-50">
+            🏀
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    {/* ================= NEWSLETTER ================= */}
+
+    <div className="text-center mb-16">
+
+      <p className="uppercase tracking-[8px] text-gray-400 text-xs mb-3">
+        Our Team
+      </p>
+
+      <h2 className="text-[55px] font-bold text-[#0B1B3B]">
+        Subscribe Our Newsletter
+      </h2>
+
+    </div>
+
+    <div className="grid lg:grid-cols-2 gap-16 items-center">
+
+     <div className="flex justify-center">
+  <img
+    src="https://cdn-icons-png.flaticon.com/512/646/646094.png"
+    alt="Envelope"
+    className="w-[280px]"
+  />
+</div>
+
+      {/* Right Content */}
+
+      <div>
+
+        <p className="text-gray-600 leading-8 mb-10">
+          Lorem ipsum dolor sit amet, consectetur
+          adipiscing elit, sed do eiusmod tempor
+          incididunt ut labore et dolore magna
+          aliqua. Ut enim ad minim veniam
+        </p>
+
+        <input
+          type="email"
+          placeholder="Your E-mail here..."
+          className="w-full h-16 rounded-full px-8 outline-none shadow-lg bg-white mb-8"
+        />
+
+        <button className="w-full h-14 bg-orange-500 hover:bg-orange-600 rounded-lg text-white font-semibold transition">
+          Subscribe Our Newsletter
+        </button>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+</section>
+   );
 }
+  

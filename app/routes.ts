@@ -3,7 +3,7 @@ import {
   route,
   index,
   layout,
-  prefix,
+  
 } from "@react-router/dev/routes";
 
 export default [
